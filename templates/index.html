@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>She Can Foundation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>She Can Foundation</h2>
+    <p>We would love to hear from you!</p>
+
+    <form action="/submit" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter Name"
+            required>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+            required>
+
+        <textarea
+            name="message"
+            placeholder="Enter Message"
+            required></textarea>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>
